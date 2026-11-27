@@ -5,9 +5,9 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
-  '@edgeone/astro@1.1.5':
-    hash: eaa5e3179156861e962dd0ad608767a7503629f71a0c262258ed1a63bf121a1f
-    path: patches/@edgeone__astro@1.1.5.patch
+  '@edgeone/astro@1.2.0':
+    hash: 6cbc2f1d92ced26de31edbd23c7352754a289e22f0b7b629858d7499b8fc1a47
+    path: patches/@edgeone__astro@1.2.0.patch
   '@waline/client@3.16.2':
     hash: 5439ccd0e030eb4d21d06257b9ae33317f1ffb3619eadb95b271a72026c3326e
     path: patches/@waline__client@3.16.2.patch
@@ -99,8 +99,8 @@ importers:
         specifier: 2.6.4
         version: 2.6.4
       '@edgeone/astro':
-        specifier: ^1.1.5
-        version: 1.1.5(patch_hash=eaa5e3179156861e962dd0ad608767a7503629f71a0c262258ed1a63bf121a1f)(astro@7.4.13(@types/node@22.20.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.2.0
+        version: 1.2.0(patch_hash=6cbc2f1d92ced26de31edbd23c7352754a289e22f0b7b629858d7499b8fc1a47)(astro@7.4.13(@types/node@22.20.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
       '@milkdown/crepe':
         specifier: ^7.23.0
         version: 7.23.0(prosemirror-model@1.25.13)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(typescript@4.9.5)
@@ -637,11 +637,11 @@ packages:
     resolution: {integrity: sha512-miLzcPaPApfChfqxxDw7nsTA8hlU4M9GZnL3UVdaxgyRzewiYaI0lsmn72SOARHgVDlVSagTTh2zWt4OcxYmmg==}
     engines: {node: '>=14'}
 
-  '@edgeone/astro@1.1.5':
-    resolution: {integrity: sha512-oraQ56CSDxoair8iM2B1QPkRrTQehmG6euS90BxDAts30LIKwehBn6vmQju/nqlIbqqcTDIrIpOPmWzdxIncpA==}
+  '@edgeone/astro@1.2.0':
+    resolution: {integrity: sha512-uscbCZjbAt7zUcXaIx4ALXt2H9zEsy6ExH3SfZ/QugahdGdLl943Jh9OorxXEqI1RR0lteL+bs+OPVW//8SWag==}
     engines: {node: 22.x}
     peerDependencies:
-      astro: ^5.0.0 || ^6.0.0
+      astro: ^5.0.0 || ^6.0.0 || ^7.0.0
 
   '@elog/cli@0.15.0-beta.1':
     resolution: {integrity: sha512-g9BAvJ90Euk7p18g7IeOBI/S7WkdAgP+vrJna16zbXyR5OXy/vB5K5VdUOb27cjTnfjHisu3AmWcdYUV8crAuA==}
@@ -5857,7 +5857,7 @@ snapshots:
 
   '@ctrl/tinycolor@4.3.1': {}
 
-  '@edgeone/astro@1.1.5(patch_hash=eaa5e3179156861e962dd0ad608767a7503629f71a0c262258ed1a63bf121a1f)(astro@7.4.13(@types/node@22.20.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@edgeone/astro@1.2.0(patch_hash=6cbc2f1d92ced26de31edbd23c7352754a289e22f0b7b629858d7499b8fc1a47)(astro@7.4.13(@types/node@22.20.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vercel/nft': 0.27.10
       astro: 7.4.13(@types/node@22.20.5)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)

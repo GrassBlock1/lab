@@ -1,4 +1,4 @@
-const path = require("path");
+const path = require("node:path");
 
 /**
  * 自定义图片路径处理器
@@ -8,12 +8,12 @@ const path = require("path");
  */
 const getImagePath = (doc, outputDir) => {
 	// 当前文档的存在路径，例如：docs/yuque
-	const docPath = doc.docPath;
+	//const docPath = doc.docPath;
 	// 当前文档永久链接
 	const slug = doc.properties.slug;
 	// 当前文档其他属性
 	// 具体可查看elog.cache.json文件docs中的结构
-	const properties = doc.properties;
+	//const properties = doc.properties;
 	// 根据自己的计算，返回该文档中图片的存放位置
 	// 图片存放根目录outputDir为：docs/images
 	// 假设文档标题为【标题1】，文档存放路径docPath为: docs/yuque

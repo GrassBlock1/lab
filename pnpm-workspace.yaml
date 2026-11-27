@@ -4,5 +4,5 @@ onlyBuiltDependencies:
   - sharp
   - workerd
 patchedDependencies:
-  '@waline/client@3.16.2': patches/@waline__client@3.16.2.patch
-  '@edgeone/astro@1.1.5': patches/@edgeone__astro@1.1.5.patch
+  "@waline/client@3.16.2": patches/@waline__client@3.16.2.patch
+  "@edgeone/astro@1.1.5": patches/@edgeone__astro@1.1.5.patch

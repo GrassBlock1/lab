@@ -32,6 +32,7 @@ https://music.163.com/#/album?id=178429151
 周末的时候趁着能够清晰思考问题的时候打开了blockbench把皮肤也不算从上到下的翻新完了，但是基本达成了目的。但是想用 novaskin wallpaper 做渲染图的时候发现它炸了许久了，只能自己学学怎么做...然后我匮乏的知识和能力连比较入门的 mine-imator 都弄不明白（我在Arch上连装都装不上、用都用不了啊），中文教程也少...
 
 其中一个形象（我直接在blockbench截图的）：
+
 ![其中一个形象](../(../../../assets/img/xlog-attachments/QmbomSnVcbeSnQcsEv4tgQk7g9th6iaqdCCRCXSuzkZvMH.png)
 
 

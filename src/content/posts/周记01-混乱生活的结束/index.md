@@ -38,7 +38,9 @@ http://www.stcmcudata.com/ - 硬件人应该挺熟，群友告诉我的时候我
 # 火星救援
 1. matrix 有表情包（贴纸）接口了，可以给聊天室添加表情包并应用，似乎也能bridge移植，之前只有element有，而且到现在它还是私有。
 2. umami 统计是支持选择自定义时间区间来查看统计结果的。
+
 ![图片](../../../assets/img/xlog-attachments/bafkreidksn6djpyl4qbuqv2r6jixknoghtlg77jjn7qams2f5puhprs7e4.png)
+
 3. bing ai 有企业版，但是我不知道怎么获取，而且普通版够用
 4. Linux 上编译后的二进制文件可以直接赋予执行权限然后 ./prod 执行。
 5. 29号放假，放到6号，7号调休，这事儿还是我家长告诉我的。

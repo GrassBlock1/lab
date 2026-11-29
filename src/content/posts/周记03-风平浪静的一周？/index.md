@@ -50,6 +50,7 @@ description: 我也不知道要写啥，开摆！
 最近也由于站点证书的问题，这周主站炸了不下两次了，每次点开来都能出现一些问题...真的是潘多拉的魔盒啊。
 看来之后得把样式做备份了，最近买了zeabur的订阅，可能之后还得搬回去，
 我都快成候鸟了都（
+
 ![图片](../../../assets/img/xlog-attachments/bafybeigqaxqvvliblcnny4pw4j5guyq7xi76triarrwugg4xkpemohk634.png)
 
 

@@ -14,6 +14,7 @@ title: "周记 #2 - 破除“社恐”属性"
 https://www.youtube.com/watch?v=4jARV_XYfdk
 
 在现实中，我是属于不太喜欢与人交流的类型。而在两三个月前我复测了自己的mbti，发现自己内倾属性依然很高，验证了这个判断。
+
 ![图片](../../../assets/img/xlog-attachments/bafkreifptycoedttz5mdbna6z2mx5esy3a5siz5s7idq4ea6mfngse7u4e.png)
 
 然而作为一个游走在充满英鱼的河里的科寄狐，“说”成为了提升专业水平的重要一环（语言学习四大样，听说读写），所以在入学的时候我就打算尽力改变现状——单就这个月来说我至少参加了两次团体的面试，努力地去接触一些友善的人。
@@ -34,7 +35,9 @@ https://www.youtube.com/watch?v=4jARV_XYfdk
 因为是第一周开始上课，所以课业压力并不是很大，除了综合英语和这语音两门课需要真切的发言外，剩下的完全可以当个小透明，对我暂时来说真的很友好（
 
 当然为了解决自己的这个问题，自己还“为3D打印机多花5块钱”（[来源](https://o3o.ca/@grassblock/111061509864724847)）加入了创客空间的一个协会，也去了那么四五次，但是吧在自打这周研讨会之前我是没太想到这花出去的钱有什么意义，直到我临回家前的那个晚上的研讨会上晚走了亿会儿白嫖到了下面这两样东西：
+
 ![我就觉得这钱花得值了](../../../assets/img/xlog-attachments/bafybeiaql6ios552kvnyenntvemzz7f7wjmugwuomccccfmkcdpt4ulzq4.png)
+
 我就觉得这钱花得值了。
 
 当然他们那个协会的气氛还是比较和谐友善（核心价值观？）的，~~至少在晚上是这样~~

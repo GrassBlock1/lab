@@ -4,6 +4,7 @@
 import { Image } from 'astro:assets';
 import XiBaoImage from '../assets/img/uploads/xibao.png';
 import RecentPosts from "/src/components/shortcodes/RecentPosts.astro";
+import FediLatestPost from '/src/components/shortcodes/fediverse/Latest.astro'
 
 > 其实分别也没有这么可怕。65万个小时后，当我们氧化成风，就能变成同一杯啤酒上两朵相邻的泡沫，就能变成同一盏路灯下两粒依偎的尘埃。宇宙中的原子并不会湮灭，而我们，也终究会在一起。
 
@@ -16,6 +17,11 @@ import RecentPosts from "/src/components/shortcodes/RecentPosts.astro";
 <RecentPosts limit={5} />
 
 [全部文章](/blog)
+
+## 日常近况
+<FediLatestPost server:defer instanceDomain="portal.gb0.dev" userId="me">
+    <p slot="fallback">最近好像确实没有什么事情？不过也有可能是你没开启 JavaScript，导致没办法拿到近况呢。</p>
+</FediLatestPost>
 
 <p><small>RSS 订阅者请注意：本站的 RSS 地址更改为了 [rss.xml](/rss.xml)，原有的地址（index.xml、feed.rss）等均会指向这个地址。</small></p>
 

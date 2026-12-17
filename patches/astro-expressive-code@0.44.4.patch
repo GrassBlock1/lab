@@ -1,0 +1,23 @@
+diff --git a/dist/index.js b/dist/index.js
+index 13877d5..50e6687 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -322,10 +322,16 @@ function getCodeBlockInfo(pre) {
+   if (!text || text.type !== "text")
+     return;
+   const data = code.data;
++  const classNames = Array.isArray(code.properties?.className)
++    ? code.properties.className
++    : typeof code.properties?.className === "string"
++      ? code.properties.className.split(/\s+/)
++      : [];
++  const langClass = classNames.find((className) => typeof className === "string" && className.startsWith("language-"));
+   return {
+-    lang: data?.lang ?? "",
++    lang: data?.lang || langClass?.slice("language-".length) || "",
+     text: text.value,
+-    meta: data?.meta ?? ""
++    meta: data?.meta ?? code.properties?.metastring ?? ""
+   };
+ }
+ 

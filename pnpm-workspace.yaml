@@ -6,3 +6,4 @@ onlyBuiltDependencies:
 patchedDependencies:
   "@waline/client@3.16.2": patches/@waline__client@3.16.2.patch
   "@edgeone/astro@1.2.0": patches/@edgeone__astro@1.2.0.patch
+  "astro-expressive-code@0.44.4": patches/astro-expressive-code@0.44.4.patch

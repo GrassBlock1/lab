@@ -11,6 +11,9 @@ patchedDependencies:
   '@waline/client@3.16.2':
     hash: 5439ccd0e030eb4d21d06257b9ae33317f1ffb3619eadb95b271a72026c3326e
     path: patches/@waline__client@3.16.2.patch
+  astro-expressive-code@0.44.4:
+    hash: dc5ac7f83cd0c2ba38fd1fa6da78aa5a1d6b7da78f00847fd6d5147c1fdad0fe
+    path: patches/astro-expressive-code@0.44.4.patch
 
 importers:
 
@@ -54,7 +57,7 @@ importers:
         version: 7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)
       astro-expressive-code:
         specifier: ^0.44.4
-        version: 0.44.4(astro@7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 0.44.4(patch_hash=dc5ac7f83cd0c2ba38fd1fa6da78aa5a1d6b7da78f00847fd6d5147c1fdad0fe)(astro@7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1))
       dompurify:
         specifier: ^3.5.0
         version: 3.5.0
@@ -7529,7 +7532,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  astro-expressive-code@0.44.4(astro@7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)):
+  astro-expressive-code@0.44.4(patch_hash=dc5ac7f83cd0c2ba38fd1fa6da78aa5a1d6b7da78f00847fd6d5147c1fdad0fe)(astro@7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       astro: 7.4.13(@types/node@22.20.7)(esbuild@0.28.2)(tsx@4.23.15)(yaml@2.9.1)
       rehype-expressive-code: 0.44.4

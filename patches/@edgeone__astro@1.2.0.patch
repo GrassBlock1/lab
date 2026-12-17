@@ -103,3 +103,31 @@ index 0d4fbbd..0fc96e1 100644
      const indexContent = generateServerEntryContent(serverEntryFile, port);
      writeFileSync(join(serverDir, 'handler.js'), indexContent);
      // Copy the compiled ISR runtime (dist/lib/isr-runtime.js, sibling of this
+diff --git a/dist/lib/dependencies.js b/dist/lib/dependencies.js
+index 6cdcdb2..955da28 100644
+--- a/dist/lib/dependencies.js
++++ b/dist/lib/dependencies.js
+@@ -136,12 +136,12 @@ export async function copyDependencies(rootDir, serverDir, fileList, logger, inc
+         if (existsSync(sourcePath) && !copiedFiles.has(file)) {
+             try {
+                 mkdirSync(dirname(targetPath), { recursive: true });
+-                cpSync(sourcePath, targetPath, { force: true });
++                cpSync(sourcePath, targetPath, { force: true, recursive: true, dereference: true });
+                 copiedFiles.add(file);
+                 fileCount++;
+             }
+             catch (e) {
+-                // Ignore individual file copy errors
++                logger.warn(`Failed to copy ${file}: ${e}`);
+             }
+         }
+     }
+@@ -166,7 +166,7 @@ export async function copyDependencies(rootDir, serverDir, fileList, logger, inc
+                 if (existsSync(sourcePath)) {
+                     try {
+                         mkdirSync(dirname(targetPath), { recursive: true });
+-                        cpSync(sourcePath, targetPath, { force: true });
++                        cpSync(sourcePath, targetPath, { force: true, recursive: true, dereference: true });
+                         copiedFiles.add(file);
+                         fileCount++;
+                     }

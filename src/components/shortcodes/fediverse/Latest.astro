@@ -6,7 +6,7 @@ import sanitize from "ultrahtml/transformers/sanitize";
 // userId: the user ID (could be the username when the instance uses software other than mastodon) of the account whose statuses you want to fetch
 const { instanceDomain, userId } = Astro.props;
 const response = await fetch(
-	`https://${instanceDomain}/api/v1/accounts/${userId}/statuses?limit=1&exclude_replies=true`,
+	`https://${instanceDomain}/api/v1/accounts/${userId}/statuses?limit=1&exclude_replies=true&exclude_reblogs=true`,
 	{
 		headers: {
 			Accept: "application/json",
@@ -20,6 +20,7 @@ if (!response.ok) {
 
 const statuses = await response.json();
 const status = statuses[0];
+const url = status?.url;
 const emojis = new Map(
 	(status?.emojis ?? []).flatMap(({ shortcode, url }) => {
 		try {
@@ -76,12 +77,16 @@ const content = await transform(status?.content ?? "", [
 ---
 <div class="fedi-status">
     <Fragment set:html={content}/>
+    <p><a class="src" href={url} target="_blank">view source</a></p>
 </div>
 <style>
     div.fedi-status {
         border: var(--border-color) 1px solid;
         padding: 1rem;
         margin: .5rem 0 0 0;
+    }
+    a.src {
+        font-size: small;
     }
 </style>
 <style is:inline>

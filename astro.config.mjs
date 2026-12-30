@@ -54,6 +54,7 @@ export default defineConfig({
 			provider: fontProviders.fontsource(),
 			name: "Fusion Pixel 12px Monospaced SC",
 			cssVariable: "--font-pixel",
+			subsets: ["latin", "extra"],
 		},
 	],
 

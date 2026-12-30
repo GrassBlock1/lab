@@ -1,7 +1,7 @@
 ---
-import { Font } from "astro:assets";
 import { i18n } from "astro:config/client";
 import Meta from "@/components/helpers/head/Meta.astro";
+import "rune-ui-font/sarasa-mono-sc.css";
 import BackToTop from "../components/BackToTop.astro";
 import Navbar from "../components/Navbar.astro";
 import Search from "../components/Search.astro";
@@ -61,7 +61,6 @@ const {
     <meta name="generator" content={Astro.generator} />
     <style is:inline set:html={globalCss}></style>
     <style is:inline set:html={contentCss}></style>
-    <Font cssVariable="--font-pixel" preload={Astro.currentLocale?.toLowerCase().startsWith("en") ? [{ subset: "latin" }] : [{ subset: "latin" }, { subset: "extra" }] } />
     <slot name="head" />
     <Meta title={ogTitle} author={author} description={description} ogImage={ogImage} />
     <title>{pageTitle}</title>

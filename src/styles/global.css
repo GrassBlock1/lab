@@ -10,7 +10,7 @@
 	--header-color: #eceff4;
 	--terminal-green: #a3be8c;
 	--terminal-yellow: #ebcb8b;
-	--font-mono: var(--font-pixel), monospace;
+	--font-mono: "Sarasa Mono SC", ui-monospace, system-ui, monospace;
 	--terminal-red: #bf616a;
 }
 
@@ -77,7 +77,7 @@ html {
 
 html,
 body {
-	font-family: var(--font-pixel), monospace;
+	font-family: var(--font-mono);
 	background-color: var(--bg-color);
 	color: var(--text-color);
 	line-height: 1.5;
@@ -102,7 +102,7 @@ a:hover {
 
 button,
 input {
-	font-family: var(--font-pixel), monospace;
+	font-family: var(--font-mono);
 }
 
 .container {

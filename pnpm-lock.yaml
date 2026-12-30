@@ -73,6 +73,9 @@ importers:
       reading-time:
         specifier: ^1.5.0
         version: 1.5.0
+      rune-ui-font:
+        specifier: 0.2.1
+        version: 0.2.1
       satteri:
         specifier: ^0.10.5
         version: 0.10.5
@@ -4173,6 +4176,9 @@ packages:
   run-async@2.4.1:
     resolution: {integrity: sha512-tvVnVv01b8c1RrA6Ep7JkStj85Guv/YrMcwqYQnwjsAS2cTmmPGBBjAjpCW7RrSodNSoE2/qg9O4bceNvUuDgQ==}
     engines: {node: '>=0.12.0'}
+
+  rune-ui-font@0.2.1:
+    resolution: {integrity: sha512-9zxkaIZKvQ2s5+iUM/imhT4VPAu8AyV37F9ftv1TDL05Y/tOjdFxDsGV4kT836LWYrrxZ3uOO+oVs7817F+0qA==}
 
   rxjs@7.8.2:
     resolution: {integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==}
@@ -10073,6 +10079,8 @@ snapshots:
   rrweb-cssom@0.6.0: {}
 
   run-async@2.4.1: {}
+
+  rune-ui-font@0.2.1: {}
 
   rxjs@7.8.2:
     dependencies:

@@ -1,7 +1,7 @@
 import mdx from "@astrojs/mdx";
 
 import sitemap from "@astrojs/sitemap";
-import { defineConfig, fontProviders } from "astro/config";
+import { defineConfig } from "astro/config";
 
 //import remarkMath from "remark-math";
 //import rehypeKatex from "rehype-katex";
@@ -50,15 +50,6 @@ export default defineConfig({
 			hastPlugins: [hastPostTable],
 		}),
 	},
-
-	fonts: [
-		{
-			provider: fontProviders.fontsource(),
-			name: "Fusion Pixel 12px Monospaced SC",
-			cssVariable: "--font-pixel",
-			subsets: ["latin", "extra"],
-		},
-	],
 
 	image: {
 		responsiveStyles: true,

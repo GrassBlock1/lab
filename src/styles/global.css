@@ -10,6 +10,7 @@
 	--header-color: #eceff4;
 	--terminal-green: #a3be8c;
 	--terminal-yellow: #ebcb8b;
+	--font-mono: var(--font-pixel), monospace;
 	--terminal-red: #bf616a;
 }
 
@@ -263,128 +264,6 @@ h1.title {
 	margin-bottom: 0.5rem;
 }
 
-div.content {
-	margin: 1rem auto;
-
-	span.date {
-		color: var(--secondary-text-color);
-		font-size: 0.9rem;
-		font-weight: 300;
-		margin-bottom: 1.5rem;
-		display: block;
-	}
-
-	span.list-date {
-		color: var(--secondary-text-color);
-		font-size: 0.9rem;
-		font-weight: 300;
-		margin-bottom: 1.5rem;
-	}
-
-	span.draft-badge {
-		color: var(--secondary-text-color);
-		font-weight: 300;
-	}
-
-	ul,
-	ol,
-	li {
-		list-style-position: inside;
-	}
-
-	ul {
-		padding-left: 20px;
-		margin-top: 0.5em;
-		margin-bottom: 1em;
-	}
-
-	ul li {
-		padding-left: 0.5em;
-		margin-bottom: 0.5em;
-		line-height: 1.3;
-	}
-
-	/*
-    pre {
-      padding: 1rem;
-      margin: 1rem auto;
-    }
-    Highlighted Code Blocks
-    pre.astro-code,
-    pre.astro-code span {
-      background-color: #3b4252 !important;
-    } */
-	div.expressive-code {
-		padding: 1rem 0;
-	}
-	pre code {
-		font-family: var(--font-pixel), monospace;
-	}
-
-	table {
-		border-collapse: collapse;
-	}
-
-	table,
-	th,
-	td {
-		border: 1px dashed var(--secondary-text-color);
-		padding: 10px;
-	}
-
-	h1,
-	h2,
-	h3,
-	h4 {
-		margin: 0.5rem 0;
-		line-height: 1.3;
-	}
-
-	a {
-		text-decoration-line: underline;
-		text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
-		text-decoration-thickness: 1px;
-		text-underline-offset: 0.18em;
-		text-decoration-skip-ink: auto;
-	}
-
-	a:hover {
-		text-decoration-color: currentColor;
-	}
-
-	div.callout-info div.callout-content a {
-		color: dodgerblue;
-	}
-	div.callout-warning div.callout-content a {
-		color: steelblue;
-	}
-
-	blockquote {
-		border-left: 1px solid var(--accent-color);
-		color: var(--text-color);
-		padding: 20px;
-		margin-left: 0;
-		margin-right: 0;
-	}
-
-	/* Responsive Images */
-	img {
-		max-width: 100%;
-		height: 100%;
-	}
-
-	span.spoiler {
-		background-color: #252525;
-		color: #252525;
-		transition: color 0.5s;
-		width: fit-content;
-	}
-
-	span.spoiler:hover {
-		color: #ffffff;
-	}
-}
-
 /* helper Class */
 .fade-in {
 	opacity: 1;
@@ -416,6 +295,10 @@ div.content {
 }
 
 @media (max-width: 480px) {
+	html {
+		padding-inline: 0.5rem;
+	}
+
 	.terminal-path {
 		font-size: 0.9rem;
 	}
@@ -425,7 +308,7 @@ div.content {
 	}
 
 	.content-box {
-		padding: 1rem;
+		padding: 1rem 0.875rem;
 	}
 }
 

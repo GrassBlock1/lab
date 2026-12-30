@@ -59,7 +59,7 @@ const {
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <style is:inline set:html={globalCss}></style>
-    <Font cssVariable="--font-pixel" preload />
+    <Font cssVariable="--font-pixel" preload={Astro.currentLocale?.toLowerCase().startsWith("en") ? [{ subset: "latin" }] : [{ subset: "latin" }, { subset: "extra" }] } />
     <slot name="head" />
     <Meta title={ogTitle} author={author} description={description} ogImage={ogImage} />
     <title>{pageTitle}</title>

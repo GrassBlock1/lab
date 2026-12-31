@@ -10,7 +10,8 @@
 	--header-color: #eceff4;
 	--terminal-green: #a3be8c;
 	--terminal-yellow: #ebcb8b;
-	--font-mono: "Sarasa Mono SC", ui-monospace, system-ui, monospace;
+	--font-mono:
+		var(--font-latin), var(--font-cjk), ui-monospace, system-ui, monospace;
 	--terminal-red: #bf616a;
 }
 
@@ -78,6 +79,8 @@ html {
 html,
 body {
 	font-family: var(--font-mono);
+	font-synthesis-weight: none;
+	font-feature-settings: "calt" 0;
 	background-color: var(--bg-color);
 	color: var(--text-color);
 	line-height: 1.5;
@@ -88,6 +91,13 @@ body {
 		color 0.3s ease;
 	text-align: left;
 	word-wrap: break-word;
+}
+
+pre,
+code {
+	font-feature-settings:
+		"calt" 1,
+		"liga" 1;
 }
 
 a {

@@ -10,6 +10,10 @@ import { satteri } from "@astrojs/markdown-satteri";
 //import node from "@astrojs/node";
 import partytown from "@astrojs/partytown";
 import edgeoneAdapter from "@edgeone/astro";
+import {
+	firaCodeHalf,
+	sarasaMonoSc,
+} from "@grassblock/astro-sarasa-mono-with-firacode";
 import expressiveCode from "astro-expressive-code";
 import satteriKatex from "satteri-katex";
 import { mdastDetectMathPlugin } from "@/plugins/satteri/math-detector.ts";
@@ -55,6 +59,27 @@ export default defineConfig({
 		responsiveStyles: true,
 		layout: "constrained",
 	},
+
+	fonts: [
+		{
+			provider: firaCodeHalf(),
+			name: "Fira Code Half",
+			cssVariable: "--font-latin",
+			weights: ["300 700"],
+			styles: ["normal"],
+			fallbacks: [],
+			optimizedFallbacks: false,
+		},
+		{
+			provider: sarasaMonoSc(),
+			name: "Sarasa Mono SC",
+			cssVariable: "--font-cjk",
+			weights: [300, 400, 600, 700],
+			styles: ["normal", "italic"],
+			fallbacks: [],
+			optimizedFallbacks: false,
+		},
+	],
 
 	i18n: {
 		locales: [

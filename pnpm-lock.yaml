@@ -40,6 +40,9 @@ importers:
       '@elog/cli':
         specifier: 0.15.0-beta.1
         version: 0.15.0-beta.1(@types/node@22.20.8)(proxy-agent@5.0.0)
+      '@grassblock/astro-sarasa-mono-with-firacode':
+        specifier: 0.2.1
+        version: 0.2.1(astro@7.5.3(@types/node@22.20.8)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
       '@tiqian/core':
         specifier: 0.1.0-alpha.15
         version: 0.1.0-alpha.15
@@ -73,9 +76,6 @@ importers:
       reading-time:
         specifier: ^1.5.0
         version: 1.5.0
-      rune-ui-font:
-        specifier: 0.2.1
-        version: 0.2.1
       satteri:
         specifier: ^0.10.5
         version: 0.10.5
@@ -882,6 +882,13 @@ packages:
 
   '@flowusx/flowus-types@0.0.5-beta.4':
     resolution: {integrity: sha512-aQXSfidzKFRJrF8lVYA7r7QOvucBbiqkjvhx61dVSXMJXH8ePV3zJw5GOKz+woe6N9fRQXJJuXjqU/rIWoKDIA==}
+
+  '@grassblock/astro-sarasa-mono-with-firacode@0.2.1':
+    resolution: {integrity: sha512-nvwLLFn+IyrcLFiuBvtsL0pAB6/abshrhMHrsvH+AROOlKSVEZZCH6PdWo5o1zNX1aynEmmAFOsW2ZV65InECA==, tarball: https://codefloe.com/api/packages/grassblock/npm/%40grassblock%2Fastro-sarasa-mono-with-firacode/-/0.2.1/astro-sarasa-mono-with-firacode-0.2.1.tgz}
+    engines: {node: '>=20'}
+    hasBin: true
+    peerDependencies:
+      astro: '>=5.7.0'
 
   '@halo-dev/api-client@2.10.0':
     resolution: {integrity: sha512-c1fgp+xzE1gQ7O36miWU2Oz+Uh1G4Hqs3clxLSxBD7vuvktgndZGZblNDi5morHB9UkiauAIQP0+PH9L9jwBfA==}
@@ -4177,9 +4184,6 @@ packages:
     resolution: {integrity: sha512-tvVnVv01b8c1RrA6Ep7JkStj85Guv/YrMcwqYQnwjsAS2cTmmPGBBjAjpCW7RrSodNSoE2/qg9O4bceNvUuDgQ==}
     engines: {node: '>=0.12.0'}
 
-  rune-ui-font@0.2.1:
-    resolution: {integrity: sha512-9zxkaIZKvQ2s5+iUM/imhT4VPAu8AyV37F9ftv1TDL05Y/tOjdFxDsGV4kT836LWYrrxZ3uOO+oVs7817F+0qA==}
-
   rxjs@7.8.2:
     resolution: {integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==}
 
@@ -6017,6 +6021,10 @@ snapshots:
       markdown-table: 2.0.0
 
   '@flowusx/flowus-types@0.0.5-beta.4': {}
+
+  '@grassblock/astro-sarasa-mono-with-firacode@0.2.1(astro@7.5.3(@types/node@22.20.8)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))':
+    dependencies:
+      astro: 7.5.3(@types/node@22.20.8)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1)
 
   '@halo-dev/api-client@2.10.0': {}
 
@@ -10079,8 +10087,6 @@ snapshots:
   rrweb-cssom@0.6.0: {}
 
   run-async@2.4.1: {}
-
-  rune-ui-font@0.2.1: {}
 
   rxjs@7.8.2:
     dependencies:
